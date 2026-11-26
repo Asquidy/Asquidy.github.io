@@ -26,7 +26,7 @@ I am now <a href="https://empiricrafting.substack.com/">blogging</a> and co-host
 </div>
 
 <ul style="list-style: none;margin-bottom: -30px;" class="research_list">
-{% assign selected_ai_slugs = "llmmarket,coasean,marketbench" | split: "," %}
+{% assign selected_ai_slugs = "personalizedllms,llmmarket,coasean,marketbench" | split: "," %}
 {% for slug in selected_ai_slugs %}
 {% assign paper = site.papers | where: "js_abbrev", slug | first %}
 {% include paper_item.html paper=paper suffix="-sel" %}
