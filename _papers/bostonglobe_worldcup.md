@@ -4,7 +4,7 @@ title: "The World Cup is Coming. Boston Isn't Ready."
 category: research
 published: 1
 journal: Boston Globe (December 2025)
-order: 202
+order: -2025.12
 trueyear: 2025
 peer: 0
 coauthors: with Chiara Farronato

@@ -3,8 +3,8 @@ layout:
 title: "Understanding the Tradeoffs of the Amazon Antitrust Case"
 category: research
 published: 1
-journal: Harvard Business Review - Digital (2024)
-order: 203
+journal: Harvard Business Review - Digital (January 2024)
+order: -2024.01
 trueyear: 2024
 peer: 0
 coauthors: with Chiara Farronato, Andrei Hagiu, and Dionne Lomax    
